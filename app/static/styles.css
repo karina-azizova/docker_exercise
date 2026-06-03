@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&display=swap');
+
+:root {
+  --bg: #e9eef5;
+  --panel: #f5f7fb;
+  --ink: #1f2d3d;
+  --accent: #376996;
+  --accent-soft: #7f95ad;
+  --border: #bcc9d8;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inconsolata', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-header,
+.site-footer,
+.main-content {
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+
+.site-header h1,
+.main-content h2 {
+  color: var(--accent);
+}
+
+nav a {
+  color: var(--accent);
+  border-color: var(--accent-soft);
+}
+
+nav a:hover {
+  background: #d7e2ef;
+}
+
+.main-content {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.dashboard {
+  max-width: 1380px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.table-wrapper table {
+  width: 100%;
+  min-width: 860px;
+}
+
+.hero-image {
+  width: min(520px, 100%);
+  height: auto;
+  border: 1px solid var(--border);
+  background: white;
+}
+
+.chart-image {
+  width: min(1100px, 100%);
+  height: auto;
+  border: 1px solid var(--border);
+  background: white;
+  display: block;
+  margin: 0 auto;
+}

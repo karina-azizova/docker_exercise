@@ -43,7 +43,7 @@ def build_survivor_chart(df: pd.DataFrame) -> str:
         .count()
         .reindex(["female", "male"], fill_value=0)
     )
-    fig, ax = plt.subplots(figsize=(6, 4))
+    fig, ax = plt.subplots(figsize=(10, 6))
     bars = ax.bar(survivors.index, survivors.values, color=["#e91e63", "#1e88e5"])
     ax.set_title("Titanic survivors by sex")
     ax.set_xlabel("Sex")

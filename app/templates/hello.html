@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>My first dynamic Website</title>
     <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <h1>Hello Flask + Docker</h1>
         <nav>
             <a href="{{ url_for('hello') }}">Home</a>
@@ -15,13 +16,13 @@
             <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">About</a>
         </nav>
     </header>
-    <main>
+    <main class="main-content">
         <h2>I have been seen {{ count }} times.</h2>
         <p>Hello {{ name }}!</p>
         <p><a href="https://www.hwr-berlin.de/en/" target="_blank" rel="noopener noreferrer">Go to HWR Berlin homepage</a></p>
-        <img src="{{ url_for('static', filename='titanic.svg') }}" alt="Titanic illustration" width="360">
+        <img class="hero-image" src="{{ url_for('static', filename='titanic.svg') }}" alt="Titanic illustration">
     </main>
-    <footer>
+    <footer class="site-footer">
         Created by Karina
     </footer>
 </body>
