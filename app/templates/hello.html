@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My first dynamic Website</title>
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+<body>
+    <header>
+        <h1>Hello Flask + Docker</h1>
+        <nav>
+            <a href="{{ url_for('hello') }}">Home</a>
+            <a href="{{ url_for('titanic') }}">Titanic</a>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">About</a>
+        </nav>
+    </header>
+    <main>
+        <h2>I have been seen {{ count }} times.</h2>
+        <p>Hello {{ name }}!</p>
+        <p><a href="https://www.hwr-berlin.de/en/" target="_blank" rel="noopener noreferrer">Go to HWR Berlin homepage</a></p>
+        <img src="{{ url_for('static', filename='titanic.svg') }}" alt="Titanic illustration" width="360">
+    </main>
+    <footer>
+        Created by Your Name
+    </footer>
+</body>
+</html>

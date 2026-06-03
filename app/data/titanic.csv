@@ -1,0 +1,16 @@
+passenger_id,name,sex,age,survived,pclass
+1,Allen,male,35,0,3
+2,Braund,male,22,0,3
+3,Cumings,female,38,1,1
+4,Futrelle,female,35,1,1
+5,Heikkinen,female,26,1,3
+6,Moran,male,27,0,3
+7,McCarthy,male,54,0,1
+8,Palsson,male,2,0,3
+9,Johnson,female,27,1,3
+10,Nasser,female,14,1,2
+11,Sandstrom,female,4,1,3
+12,Bonnell,female,58,1,1
+13,Hansen,male,20,0,3
+14,Andersson,male,39,0,2
+15,McGowan,female,15,1,3

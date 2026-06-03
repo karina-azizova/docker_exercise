@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Titanic Data</title>
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+<body>
+    <header>
+        <h1>Titanic Dashboard</h1>
+        <nav>
+            <a href="{{ url_for('hello') }}">Home</a>
+            <a href="{{ url_for('titanic') }}">Titanic</a>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">About</a>
+        </nav>
+    </header>
+    <main>
+        <h2>First five rows</h2>
+        {{ table | safe }}
+
+        <h2>How many women and men survived</h2>
+        <img src="data:image/png;base64,{{ chart }}" alt="Titanic survivors chart">
+    </main>
+    <footer>
+        Created by Your Name
+    </footer>
+</body>
+</html>
